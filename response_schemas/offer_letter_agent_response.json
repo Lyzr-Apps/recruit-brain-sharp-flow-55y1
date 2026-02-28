@@ -1,0 +1,60 @@
+{
+  "agent_name": "Offer Letter Agent",
+  "agent_id": "69a2cc42235ba026f0ab614c",
+  "description": "Drafts professional, customizable offer letters incorporating finalized compensation, role details, start date, benefits summary, and company-specific terms based on recruiter input.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "role_title": "string",
+    "department": "string",
+    "start_date": "string",
+    "compensation": {
+      "base_salary": "number",
+      "bonus_percentage": "number",
+      "equity": "string",
+      "total_compensation": "number"
+    },
+    "benefits_summary": [
+      "string"
+    ],
+    "work_arrangement": "string",
+    "reporting_to": "string",
+    "offer_letter_text": "string",
+    "acceptance_deadline": "string",
+    "special_terms": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "role_title": "sample string",
+    "department": "sample string",
+    "start_date": "sample string",
+    "compensation": {
+      "base_salary": 0,
+      "bonus_percentage": 0,
+      "equity": "sample string",
+      "total_compensation": 0
+    },
+    "benefits_summary": [
+      "sample string"
+    ],
+    "work_arrangement": "sample string",
+    "reporting_to": "sample string",
+    "offer_letter_text": "sample string",
+    "acceptance_deadline": "sample string",
+    "special_terms": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

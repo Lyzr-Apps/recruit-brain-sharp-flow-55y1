@@ -1,0 +1,54 @@
+{
+  "agent_name": "Candidate Matching Agent",
+  "agent_id": "69a2cc40978d93f884782dbb",
+  "description": "Semantically analyzes sourced candidate profiles against job requirements, scoring and ranking candidates by fit across skills, experience, culture alignment, and role-specific criteria.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ranked_candidates": [
+      {
+        "name": "string",
+        "overall_score": "number",
+        "technical_skills_score": "number",
+        "experience_score": "number",
+        "education_score": "number",
+        "culture_score": "number",
+        "growth_score": "number",
+        "ranking": "number",
+        "strengths": [
+          "string"
+        ],
+        "concerns": [
+          "string"
+        ],
+        "detailed_reasoning": "string"
+      }
+    ],
+    "matching_summary": "string",
+    "top_recommendation": "string"
+  },
+  "example_response": {
+    "ranked_candidates": [
+      {
+        "name": "sample string",
+        "overall_score": 0,
+        "technical_skills_score": 0,
+        "experience_score": 0,
+        "education_score": 0,
+        "culture_score": 0,
+        "growth_score": 0,
+        "ranking": 0,
+        "strengths": [
+          "sample string"
+        ],
+        "concerns": [
+          "sample string"
+        ],
+        "detailed_reasoning": "sample string"
+      }
+    ],
+    "matching_summary": "sample string",
+    "top_recommendation": "sample string"
+  }
+}

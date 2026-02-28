@@ -1,0 +1,62 @@
+{
+  "agent_name": "Interview Analysis Agent",
+  "agent_id": "69a2cc7be02cb30386203669",
+  "description": "Analyzes interview transcripts/notes and generates structured, unbiased evaluation reports covering technical competency, communication, culture fit, and overall recommendation.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "role_title": "string",
+    "interview_date": "string",
+    "technical_score": "number",
+    "problem_solving_score": "number",
+    "communication_score": "number",
+    "culture_fit_score": "number",
+    "leadership_score": "number",
+    "overall_score": "number",
+    "recommendation": "string",
+    "strengths": [
+      "string"
+    ],
+    "concerns": [
+      "string"
+    ],
+    "follow_up_points": [
+      "string"
+    ],
+    "executive_summary": "string",
+    "detailed_analysis": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "role_title": "sample string",
+    "interview_date": "sample string",
+    "technical_score": 0,
+    "problem_solving_score": 0,
+    "communication_score": 0,
+    "culture_fit_score": 0,
+    "leadership_score": 0,
+    "overall_score": 0,
+    "recommendation": "sample string",
+    "strengths": [
+      "sample string"
+    ],
+    "concerns": [
+      "sample string"
+    ],
+    "follow_up_points": [
+      "sample string"
+    ],
+    "executive_summary": "sample string",
+    "detailed_analysis": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "agent_name": "Interview Scheduler Agent",
+  "agent_id": "69a2cc62bcf93f8a17ed64bc",
+  "description": "Checks calendar availability, creates interview events, and sends invitation emails to candidates and interviewers with all relevant details and preparation materials.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "scheduled_interviews": [
+      {
+        "candidate_name": "string",
+        "interview_date": "string",
+        "interview_time": "string",
+        "duration_minutes": "number",
+        "interviewers": [
+          "string"
+        ],
+        "meeting_link": "string",
+        "calendar_event_id": "string",
+        "status": "string"
+      }
+    ],
+    "emails_sent": [
+      {
+        "recipient": "string",
+        "type": "string",
+        "status": "string"
+      }
+    ],
+    "scheduling_summary": "string"
+  },
+  "example_response": {
+    "scheduled_interviews": [
+      {
+        "candidate_name": "sample string",
+        "interview_date": "sample string",
+        "interview_time": "sample string",
+        "duration_minutes": 0,
+        "interviewers": [
+          "sample string"
+        ],
+        "meeting_link": "sample string",
+        "calendar_event_id": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "emails_sent": [
+      {
+        "recipient": "sample string",
+        "type": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "scheduling_summary": "sample string"
+  }
+}

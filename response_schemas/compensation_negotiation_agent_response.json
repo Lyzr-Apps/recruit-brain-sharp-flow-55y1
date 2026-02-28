@@ -1,0 +1,88 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "69a2cc41978d93f884782dbf",
+  "description": "Provides salary benchmarking insights using web data, generates negotiation strategies within defined budget constraints, and recommends optimal compensation packages aligned with candidate expectations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "market_data": {
+      "role_title": "string",
+      "location": "string",
+      "percentile_25": "number",
+      "percentile_50": "number",
+      "percentile_75": "number",
+      "percentile_90": "number",
+      "data_sources": [
+        "string"
+      ]
+    },
+    "recommended_package": {
+      "base_salary": "number",
+      "bonus_percentage": "number",
+      "equity_value": "number",
+      "total_compensation": "number",
+      "justification": "string"
+    },
+    "package_options": [
+      {
+        "tier": "string",
+        "base_salary": "number",
+        "bonus": "number",
+        "equity": "number",
+        "total": "number",
+        "description": "string"
+      }
+    ],
+    "negotiation_strategy": {
+      "talking_points": [
+        "string"
+      ],
+      "counter_offer_responses": [
+        "string"
+      ],
+      "risk_assessment": "string"
+    },
+    "summary": "string"
+  },
+  "example_response": {
+    "market_data": {
+      "role_title": "sample string",
+      "location": "sample string",
+      "percentile_25": 0,
+      "percentile_50": 0,
+      "percentile_75": 0,
+      "percentile_90": 0,
+      "data_sources": [
+        "sample string"
+      ]
+    },
+    "recommended_package": {
+      "base_salary": 0,
+      "bonus_percentage": 0,
+      "equity_value": 0,
+      "total_compensation": 0,
+      "justification": "sample string"
+    },
+    "package_options": [
+      {
+        "tier": "sample string",
+        "base_salary": 0,
+        "bonus": 0,
+        "equity": 0,
+        "total": 0,
+        "description": "sample string"
+      }
+    ],
+    "negotiation_strategy": {
+      "talking_points": [
+        "sample string"
+      ],
+      "counter_offer_responses": [
+        "sample string"
+      ],
+      "risk_assessment": "sample string"
+    },
+    "summary": "sample string"
+  }
+}
